@@ -1,0 +1,11 @@
+{
+  "name": "cf-links-directory",
+  "version": "1.0.0",
+  "description": "Cloudflare Links & Tools Directory",
+  "scripts": {
+    "dev": "wrangler pages dev public --d1 LINKS_DB",
+    "deploy": "wrangler pages deploy public"
+  },
+  "keywords": ["cloudflare", "tools", "directory"],
+  "author": "CSUP Team"
+}

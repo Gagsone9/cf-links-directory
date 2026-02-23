@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloudflare Links & Tools Directory</title>
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('cf-links-theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <span class="brand-icon">🔗</span>
+      <span>CF Links & Tools</span>
+    </div>
+    <div class="header-right">
+      <a href="/admin.html" class="button">⚙️ Admin</a>
+      <button id="themeToggle" class="button" title="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="search-section">
+      <h1>Cloudflare Tools Directory</h1>
+      <p>Quick access to all internal Cloudflare tools and resources</p>
+      <div class="search-box">
+        <input 
+          type="text" 
+          id="searchInput" 
+          class="search-input" 
+          placeholder="Search tools, products, or descriptions..."
+        >
+        <span class="search-icon">🔍</span>
+      </div>
+    </div>
+
+    <div id="categoriesContainer" class="categories-grid">
+      <!-- Categories will be loaded here -->
+    </div>
+
+    <div id="emptyState" class="empty-state" style="display: none;">
+      <div class="empty-state-icon">📭</div>
+      <h3>No tools found</h3>
+      <p>Try adjusting your search or check back later.</p>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
