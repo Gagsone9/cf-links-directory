@@ -6,6 +6,13 @@
     "dev": "wrangler pages dev public --d1 LINKS_DB",
     "deploy": "wrangler pages deploy public"
   },
-  "keywords": ["cloudflare", "tools", "directory"],
-  "author": "CSUP Team"
+  "keywords": [
+    "cloudflare",
+    "tools",
+    "directory"
+  ],
+  "author": "CSUP Team",
+  "devDependencies": {
+    "wrangler": "^4.67.0"
+  }
 }
